@@ -1,7 +1,7 @@
-structure_id,family,state,provenance,assembly,n_residues,n_helices,avg_angle_deg,avg_tilt_deg,d_alpha12_nm,Rg_xy_A,Rg_z_A,anisotropy_rho,file_allatom,file_cg
-FCP_LH,FCP,LH,all-atom MD (OPES/MSM),monomer,169,3,26.6,22.7,0.708,12.75,15.14,0.842,all-atom/FCP_LH.pdb,coarse-grained/FCP_LH.cg.pdb
-FCP_qE,FCP,qE,all-atom MD (OPES/MSM),FCP–LHCX1 heterodimer,169,4,48.4,33.0,0.741,12.99,15.05,0.863,all-atom/FCP_qE.pdb,coarse-grained/FCP_qE.cg.pdb
-LHCII_LH,LHCII,LH,all-atom MD,monomer,218,5,45.2,37.4,2.543,15.36,16.32,0.941,all-atom/LHCII_LH.pdb,coarse-grained/LHCII_LH.cg.pdb
-LHCII_qE,LHCII,qE,all-atom MD,monomer,218,5,27.4,31.0,0.975,15.35,16.18,0.949,all-atom/LHCII_qE.pdb,coarse-grained/LHCII_qE.cg.pdb
-LHCII_MSM_LH,LHCII,LH,CG membrane MD + VAMPnet/MSM,monomer,218,5,43.1,37.4,2.464,14.95,16.03,0.933,all-atom/LHCII_MSM_LH.pdb,coarse-grained/LHCII_MSM_LH.cg.pdb
-LHCII_MSM_qE,LHCII,qE,CG membrane MD + VAMPnet/MSM,monomer,218,5,32.4,34.3,1.004,15.23,15.57,0.978,all-atom/LHCII_MSM_qE.pdb,coarse-grained/LHCII_MSM_qE.cg.pdb
+structure_id,family,state,assembly,n_residues,n_helices,avg_angle_deg,avg_tilt_deg,d_alpha12_nm,Rg_xy_A,Rg_z_A,anisotropy_rho
+FCP_LH,FCP,LH,monomer,169,3,26.6,22.7,0.708,12.75,15.14,0.842
+FCP_qE,FCP,qE,FCP+LHCX1 heterodimer,169,4,48.4,33,0.741,12.99,15.05,0.863
+LHCII_LH,LHCII,LH,monomer,218,5,45.2,37.4,2.543,15.36,16.32,0.941
+LHCII_qE,LHCII,qE,monomer,218,5,27.4,31,0.975,15.35,16.18,0.949
+LHCII_MSM_LH,LHCII,LH,monomer,218,5,43.1,37.4,2.464,14.95,16.03,0.933
+LHCII_MSM_qE,LHCII,qE,monomer,218,5,32.4,34.3,1.004,15.23,15.57,0.978
