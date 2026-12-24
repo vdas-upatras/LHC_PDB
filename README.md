@@ -32,3 +32,6 @@ Relevant publications:
 
 [6] Anthi Chrysafoudi, Sayan Maity, Ulrich Kleinekathöfer, Vangelis Daskalakis; Robust Strategy for Photoprotection in the Light-Harvesting Antenna of Diatoms: A Molecular Dynamics Study. J. Phys. Chem. Lett. 7 October 2021; 12 (39): 9626–9633. https://doi.org/10.1021/acs.jpclett.1c02498
 
+[7] Vangelis Daskalakis, Sayan Maity, Cameron Lewis Hart, Taxiarchis Stergiannakos, Christopher D. P. Duffy, Ulrich Kleinekathöfer; Structural Basis for Allosteric Regulation in the Major Antenna Trimer of Photosystem II. J. Phys. Chem. B 14 November 2019; 123 (45): 9609–9615. https://doi.org/10.1021/acs.jpcb.9b09767
+
+[8] Vangelis Daskalakis, Sotiris Papadatos, Taxiarchis Stergiannakos; The conformational phase space of the photoprotective switch in the major light harvesting complex II. Chem. Commun. 2020; 56 (76): 11215–11218. https://doi.org/10.1039/d0cc04486e
